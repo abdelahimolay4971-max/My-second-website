@@ -1,0 +1,249 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: #2F2FE4;
+    color: whitesmoke;
+}
+
+.navigation{
+    font-size: 20px;
+    background-color: #1A1953;
+    display: flex;
+    justify-content: space-between;
+}
+
+.navigation p{
+    font-weight: bold;
+
+}
+
+i{
+    color: #F3BE7A;
+    font-weight: bold;
+    font-size: 50px;
+}
+
+input{
+    font-size: 20px;
+    border-radius: 20px;
+}
+
+.container{
+    margin-top: 7em;
+    
+}
+
+
+.container p {
+    float: left;
+    font-weight: bold;
+}
+
+.container h1 {
+    font-size:50px;
+}
+
+
+.container img{
+    border-radius: 10%;
+    box-shadow: 5px  0px 10px 20px #1A1953;
+    position: relative;
+    left: 30em;
+    bottom: 70px;
+    
+}
+
+ span{
+    display: flex;
+    justify-content: center;
+}
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr  ;
+    grid-template-rows: 1fr 1fr  ;
+}
+
+
+.card{
+    background-color: #1A1953;
+    box-shadow: 10px 10px 10px 5px ;
+    margin: 10px;
+    padding: 10px;
+    border: 2px black;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: center;
+    width: 200px;
+}
+
+.cards h1{
+    margin-bottom:30px ;
+}
+.cards p{
+    margin-top:30px ;
+}
+.cards img{
+    border-radius: 60%;
+}
+
+footer{
+    text-align: center;
+    margin-top: 50px;
+}
+
+button:hover{
+    background-color: #2F2FE4;
+}
+
+button{
+    background-color: #1A1953;
+    margin-top: 10em;
+    margin-bottom: 100px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 30px;
+}
+
+a{
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+/* Fade in for page */
+body {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Navigation slide down */
+.navigation {
+    animation: slideDown 0.8s ease-in-out;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Cards hover effect */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* Image animation */
+.container img {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Button animation */
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .container img {
+        left: 10em;
+        bottom: 40px;
+        width: 200px;
+    }
+
+    .container h1 {
+        font-size: 35px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .navigation {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .container {
+        margin-top: 4em;
+        text-align: center;
+    }
+
+    .container p {
+        float: none;
+    }
+
+    .container img {
+        position: static;
+        width: 150px;
+        margin-top: 20px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    input {
+        width: 80%;
+    }
+}
